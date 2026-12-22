@@ -1,5 +1,5 @@
 {
-  "revision": 5,
+  "revision": 6,
   "presets": [
     {
       "id": "openai",
@@ -21,7 +21,8 @@
         "anthropic.com",
         "claude.ai",
         "claude.com",
-        "claudeusercontent.com"
+        "claudeusercontent.com",
+        "http-intake.logs.us5.datadoghq.com"
       ]
     },
     {
